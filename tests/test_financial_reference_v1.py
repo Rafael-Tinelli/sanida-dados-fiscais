@@ -19,7 +19,7 @@ from sanida_fiscal.financial_reference_v1 import (
     parse_bcb_selic_meta_sgs432_snapshot,
 )
 from sanida_fiscal.financial_source_catalog_v1 import run_registered_financial_source_pipeline
-from sanida_fiscal.sources_v1 import CollectionStatus, ParseStatus, ParserIncompatibleError
+from sanida_fiscal.sources_v1 import CollectionStatus, FailureKind, ParseStatus, ParserIncompatibleError
 
 
 NOW = datetime(2026, 9, 13, 22, 0, tzinfo=timezone.utc)
@@ -252,3 +252,140 @@ def test_update_taxas_contains_no_ftp_or_static_reference_fallback():
         assert token not in text
     assert "run_registered_financial_source_pipeline" in text
     assert "build_financial_reference_artifact" in text
+
+
+@pytest.mark.parametrize(("source_id", "body"), [
+    ("BCB_SELIC_META_SGS_432", SELIC_FIXTURE),
+    ("BCB_CDI_DAILY_SGS_12", CDI_FIXTURE),
+])
+@pytest.mark.parametrize("previous_state", [False, True])
+def test_financial_unconditional_304_retries_and_parses_new_body(
+    tmp_path, source_id, body, previous_state, capsys
+):
+    earlier = NOW.replace(hour=21)
+    if previous_state:
+        _run(tmp_path, source_id, body, observed_at_utc=earlier)
+    requests = []
+
+    def handler(request):
+        requests.append(request)
+        assert "if-none-match" not in request.headers
+        assert "if-modified-since" not in request.headers
+        if len(requests) == 1:
+            assert "cache-control" not in request.headers
+            return httpx.Response(304, headers={"etag": 'W/"prior"'})
+        assert len(requests) == 2
+        assert request.url == requests[0].url
+        assert request.headers["cache-control"] == "no-cache, no-store, max-age=0"
+        assert request.headers["pragma"] == "no-cache"
+        return httpx.Response(200, content=body, headers={"content-type": "application/json"})
+
+    run = run_registered_financial_source_pipeline(
+        source_id=source_id, observed_at_utc=NOW,
+        snapshot_root=tmp_path / "snapshots",
+        state_root=tmp_path / "state",
+        candidate_root=tmp_path / "candidates",
+        transport=httpx.MockTransport(handler),
+        use_http_validators=False,
+    )
+    assert len(requests) == run.collection.attempts == 2
+    assert run.collection.status == CollectionStatus.COLLECTED
+    assert run.collection.http_status == 200
+    assert run.candidate.status == ParseStatus.PARSED
+    assert run.candidate.observed_at_utc == NOW
+    assert run.state.last_observed_at_utc == NOW
+    assert f"UNCONDITIONAL_304_RETRY; source_id={source_id}" in capsys.readouterr().out
+    assert run.collection.snapshot is not None
+
+
+@pytest.mark.parametrize(("source_id", "body"), [
+    ("BCB_SELIC_META_SGS_432", SELIC_FIXTURE),
+    ("BCB_CDI_DAILY_SGS_12", CDI_FIXTURE),
+])
+@pytest.mark.parametrize("previous_state", [False, True])
+def test_financial_repeated_unconditional_304_blocks_new_artifact(
+    tmp_path, source_id, body, previous_state
+):
+    previous = _run(tmp_path, source_id, body, observed_at_utc=NOW.replace(hour=21)) if previous_state else None
+    requests = []
+
+    def handler(request):
+        requests.append(request)
+        return httpx.Response(304, headers={"etag": 'W/"prior"'})
+
+    run = run_registered_financial_source_pipeline(
+        source_id=source_id, observed_at_utc=NOW,
+        snapshot_root=tmp_path / "snapshots",
+        state_root=tmp_path / "state",
+        candidate_root=tmp_path / "candidates",
+        transport=httpx.MockTransport(handler),
+        use_http_validators=False,
+    )
+    assert len(requests) == run.collection.attempts == 2
+    assert run.collection.status == CollectionStatus.SOURCE_UNAVAILABLE
+    assert run.collection.http_status == 304
+    assert run.collection.failure_kind == FailureKind.HTTP_SERVER_ERROR
+    assert run.collection.error_detail == "unexpected_unconditional_304"
+    assert run.collection.snapshot is None
+    assert run.candidate is None
+    if previous is not None:
+        assert run.state.last_candidate_sha256 == previous.state.last_candidate_sha256
+        assert run.state.last_parsed_at_utc == previous.state.last_parsed_at_utc
+    else:
+        assert run.state.last_candidate_sha256 is None
+    other_id, other_body = (
+        ("BCB_CDI_DAILY_SGS_12", CDI_FIXTURE)
+        if source_id == "BCB_SELIC_META_SGS_432"
+        else ("BCB_SELIC_META_SGS_432", SELIC_FIXTURE)
+    )
+    other = _run(tmp_path, other_id, other_body)
+    with pytest.raises(FinancialArtifactBoundaryError, match="no current PARSED candidate"):
+        build_financial_reference_artifact(
+            selic_run=run if source_id == "BCB_SELIC_META_SGS_432" else other,
+            cdi_run=run if source_id == "BCB_CDI_DAILY_SGS_12" else other,
+            generated_at_utc="2026-09-13T22:00:00Z",
+        )
+
+
+def test_unconditional_304_respects_single_attempt_budget(tmp_path):
+    requests = []
+    def handler(request):
+        requests.append(request)
+        return httpx.Response(304)
+    run = run_registered_financial_source_pipeline(
+        source_id="BCB_CDI_DAILY_SGS_12", observed_at_utc=NOW,
+        snapshot_root=tmp_path / "snapshots",
+        state_root=tmp_path / "state",
+        candidate_root=tmp_path / "candidates",
+        transport=httpx.MockTransport(handler),
+        max_attempts=1, use_http_validators=False,
+    )
+    assert len(requests) == run.collection.attempts == 1
+    assert run.collection.status == CollectionStatus.SOURCE_UNAVAILABLE
+    assert run.collection.error_detail == "unexpected_unconditional_304"
+
+
+def test_conditional_financial_304_is_not_retried(tmp_path):
+    def collect(handler, observed_at):
+        return run_registered_financial_source_pipeline(
+            source_id="BCB_CDI_DAILY_SGS_12", observed_at_utc=observed_at,
+            snapshot_root=tmp_path / "snapshots",
+            state_root=tmp_path / "state",
+            candidate_root=tmp_path / "candidates",
+            transport=httpx.MockTransport(handler),
+            use_http_validators=True,
+        )
+    first = collect(lambda request: httpx.Response(
+        200, content=CDI_FIXTURE,
+        headers={"content-type": "application/json", "etag": 'W/"prior"'},
+    ), NOW.replace(hour=21))
+    requests = []
+    def conditional(request):
+        requests.append(request)
+        assert request.headers["if-none-match"] == 'W/"prior"'
+        return httpx.Response(304, headers={"etag": 'W/"prior"'})
+    run = collect(conditional, NOW)
+    assert len(requests) == run.collection.attempts == 1
+    assert run.collection.status == CollectionStatus.NOT_MODIFIED
+    assert run.candidate is None
+    assert run.state.last_candidate_sha256 == first.state.last_candidate_sha256
