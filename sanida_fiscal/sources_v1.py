@@ -195,7 +195,9 @@ class HttpCollectorV1:
         retry_policy: RetryPolicy | None = None,
         transport: httpx.BaseTransport | None = None,
         headers: Mapping[str, str] | None = None,
+        retry_unconditional_304: bool = False,
     ):
+        self.retry_unconditional_304 = retry_unconditional_304
         self.snapshot_store = snapshot_store
         self.retry_policy = retry_policy or RetryPolicy()
         self.transport = transport
@@ -213,6 +215,7 @@ class HttpCollectorV1:
         last_detail: str | None = None
         last_status: int | None = None
         request_headers = dict(self.headers)
+        revalidation_attempted = False
         if conditional_etag:
             request_headers["If-None-Match"] = conditional_etag
         if conditional_last_modified:
@@ -231,6 +234,35 @@ class HttpCollectorV1:
                     last_modified = response.headers.get("last-modified") or conditional_last_modified
 
                     if response.status_code == 304:
+                        if (
+                            self.retry_unconditional_304
+                            and "if-none-match" not in response.request.headers
+                            and "if-modified-since" not in response.request.headers
+                        ):
+                            # An unconditional full-body acquisition cannot use
+                            # a 304 as evidence of a newly retrieved snapshot.
+                            if not revalidation_attempted and attempt < self.retry_policy.max_attempts:
+                                revalidation_attempted = True
+                                request_headers = {
+                                    key: value for key, value in request_headers.items()
+                                    if key.lower() not in {"cache-control", "pragma"}
+                                }
+                                request_headers.update({
+                                    "Cache-Control": "no-cache, no-store, max-age=0",
+                                    "Pragma": "no-cache",
+                                })
+                                print(f"UNCONDITIONAL_304_RETRY; source_id={source.source_id}; attempt={attempt + 1}")
+                                continue
+                            return CollectionResult(
+                                source_id=source.source_id,
+                                source_url=source.url,
+                                observed_at_utc=observed_at_utc,
+                                status=CollectionStatus.SOURCE_UNAVAILABLE,
+                                attempts=attempt,
+                                http_status=304,
+                                failure_kind=FailureKind.HTTP_SERVER_ERROR,
+                                error_detail="unexpected_unconditional_304",
+                            )
                         return CollectionResult(
                             source_id=source.source_id,
                             source_url=source.url,
