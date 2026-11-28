@@ -1,0 +1,59 @@
+name: Diagnostic - BCB unconditional HTTP 304
+on:
+  push:
+    branches: [diagnostics/esocial-two-network-20261125]
+    paths: [.github/workflows/diagnose-bcb-unconditional-304.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 5d5febc979cea9a117328a2154a34aeee5376a2a
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r requirements.txt
+      - name: Compare unconditional and conditional requests
+        run: |
+          python - <<'PY'
+          import datetime as dt, hashlib, json, httpx, time
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from update_taxas import HEADERS, FINANCIAL_SOURCE_IDS
+          from sanida_fiscal.financial_source_catalog_v1 import financial_parser_binding, _resolve_runtime_source_and_parser
+          from sanida_fiscal.sources_v1 import load_source_registry
+          registry=load_source_registry(Path("docs/financial-source-registry-v1.json"))
+          now=dt.datetime.now(dt.timezone.utc)
+          keys=["etag","last-modified","cache-control","age","via","server","date","vary","x-cache","content-type","content-length","expires","cf-cache-status"]
+          print("HTTPX_VERSION="+httpx.__version__,flush=True)
+          for sid in FINANCIAL_SOURCE_IDS:
+              src,_=_resolve_runtime_source_and_parser(source_id=sid,source=registry[sid],binding=financial_parser_binding(sid),observed_at_utc=now)
+              assert urlsplit(src.url).hostname=="api.bcb.gov.br"
+              etag=None
+              for label in ("plain_a","plain_b","revalidate_a","plain_c","revalidate_b","conditional_control","plain_after_control"):
+                  h=dict(HEADERS)
+                  if label.startswith("revalidate"):
+                      h.update({"Cache-Control":"no-cache, no-store, max-age=0","Pragma":"no-cache"})
+                  if label=="conditional_control":
+                      if not etag:
+                          print("SKIPPED_CONTROL="+sid,flush=True)
+                          continue
+                      h["If-None-Match"]=etag
+                  start=time.monotonic()
+                  try:
+                      with httpx.Client(timeout=15,follow_redirects=True) as c:
+                          req=c.build_request("GET",src.url,headers=h)
+                          res=c.send(req)
+                      if res.status_code==200 and res.headers.get("etag"):
+                          etag=res.headers["etag"]
+                      data={"source_id":sid,"variant":label,"status":res.status_code,"request_headers":dict(res.request.headers),"response_headers":{k:res.headers.get(k) for k in keys},"initial_url":src.url,"final_url":str(res.url),"redirects":len(res.history),"body_bytes":len(res.content),"sha256":hashlib.sha256(res.content).hexdigest(),"seconds":round(time.monotonic()-start,2)}
+                  except Exception as e:
+                      data={"source_id":sid,"variant":label,"error":type(e).__name__,"detail":str(e)[:200]}
+                  print("PROBE="+json.dumps(data,sort_keys=True),flush=True)
+          print("DIAGNOSTIC_COMPLETE=TRUE",flush=True)
+          PY
