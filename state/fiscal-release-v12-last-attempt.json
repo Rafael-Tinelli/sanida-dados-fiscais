@@ -1,9 +1,176 @@
 {
-  "attempted_at_utc": "2026-11-27T19:10:27.232030Z",
-  "previous_release_id": "fiscal-v1-sha256-3e7e4f8a7031484e4944150b363d739feef852a1b5abbe90b4e6c0e7449c2e94",
-  "promotion_outcome": "BLOCKED_BEFORE_DIFF",
-  "reasons": [
-    "INSS_TABLE_CURRENT: official source unavailable: ConnectError"
+  "attempted_at_utc": "2026-11-28T17:48:41.365775Z",
+  "candidate_release_id": "candidate-v1-2",
+  "changed_rules": [
+    {
+      "candidate_rule_version": "1.0.3",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.2",
+      "rule_id": "inss.employee.progressive_table"
+    },
+    {
+      "candidate_rule_version": "1.0.4",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.3",
+      "rule_id": "irrf.dependent_deduction"
+    },
+    {
+      "candidate_rule_version": "1.0.4",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.3",
+      "rule_id": "irrf.monthly.progressive_table"
+    },
+    {
+      "candidate_rule_version": "1.0.4",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.3",
+      "rule_id": "irrf.reduction.2026"
+    },
+    {
+      "candidate_rule_version": "1.0.4",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.3",
+      "rule_id": "irrf.simplified_monthly_discount"
+    },
+    {
+      "candidate_rule_version": "1.0.4",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.3",
+      "rule_id": "termination.partial_output_scope"
+    },
+    {
+      "candidate_rule_version": "1.0.3",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.2",
+      "rule_id": "termination.salary_balance"
+    },
+    {
+      "candidate_rule_version": "1.0.3",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.2",
+      "rule_id": "thirteenth.inss.separate_assessment"
+    },
+    {
+      "candidate_rule_version": "1.0.5",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.4",
+      "rule_id": "thirteenth.irrf.reduction.2026"
+    },
+    {
+      "candidate_rule_version": "1.0.4",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.3",
+      "rule_id": "vacation.inss.enjoyed"
+    },
+    {
+      "candidate_rule_version": "1.0.5",
+      "change_class": "SOURCE_REFRESH_NO_CHANGE",
+      "changed_paths": [
+        "provenance[0].observed_at_utc",
+        "provenance[0].snapshot_path",
+        "provenance[0].snapshot_sha256",
+        "quality.last_validated_at_utc",
+        "rule_version"
+      ],
+      "occurrence": 0,
+      "previous_rule_version": "1.0.4",
+      "rule_id": "vacation.irrf.reduction.2026"
+    }
   ],
+  "contract_changed_paths": [],
+  "contract_schema_version": "1.2.0",
+  "previous_release_id": "fiscal-v1-sha256-3e7e4f8a7031484e4944150b363d739feef852a1b5abbe90b4e6c0e7449c2e94",
+  "promotion_outcome": "REVIEW_REQUIRED",
+  "publication_status": "REVIEW_REQUIRED",
+  "reasons": [
+    "termination.partial_output_scope: source refresh on structural rule requires human review",
+    "termination.salary_balance: source refresh on structural rule requires human review",
+    "thirteenth.inss.separate_assessment: source refresh on structural rule requires human review",
+    "thirteenth.irrf.reduction.2026: automatic promotion requires parser-backed hashed evidence",
+    "vacation.inss.enjoyed: source refresh on structural rule requires human review",
+    "vacation.irrf.reduction.2026: automatic promotion requires parser-backed hashed evidence"
+  ],
+  "review_issue_action": "UPSERT_REQUIRED",
+  "review_key": "ce95d681c61c84fc9a1ff7954806327befbde4b0dae23a7d1d8c58477a4b3b97",
   "schema_version": "1.0.0"
 }

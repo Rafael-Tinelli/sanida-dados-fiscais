@@ -6,7 +6,7 @@
     "H29"
   ],
   "approval": {
-    "required_command": "/approve 68847263fcbd2f51a8483151073f579d317d2dc5bc5e1b94327f88867b0e1c16",
+    "required_command": "/approve ce95d681c61c84fc9a1ff7954806327befbde4b0dae23a7d1d8c58477a4b3b97",
     "stale_review_must_block_publication": true
   },
   "bootstrap_baseline": null,
@@ -14,28 +14,16 @@
   "candidate_rule_count": 32,
   "candidate_schema_version": "1.2.0",
   "contract_changed_paths": [],
-  "created_at_utc": "2026-11-11T23:38:34.979817Z",
-  "previous_release_id": "fiscal-v1-sha256-a720ba6ccf9683371c0bc8e6dad868f4267ba42bac00935c7efbc2c5cbeea648",
+  "created_at_utc": "2026-11-28T17:48:41.365775Z",
+  "previous_release_id": "fiscal-v1-sha256-3e7e4f8a7031484e4944150b363d739feef852a1b5abbe90b4e6c0e7449c2e94",
   "promotion_outcome": "REVIEW_REQUIRED",
   "reasons": [
-    "technical.contract_vigency_and_quality: source refresh on structural rule requires human review",
-    "termination.acquired_and_overdue_vacation: source refresh on structural rule requires human review",
     "termination.partial_output_scope: source refresh on structural rule requires human review",
     "termination.salary_balance: source refresh on structural rule requires human review",
-    "termination.thirteenth_proportional: source refresh on structural rule requires human review",
-    "termination.vacation_proportional: source refresh on structural rule requires human review",
-    "thirteenth.accrual.twelfths: source refresh on structural rule requires human review",
-    "thirteenth.advance: source refresh on structural rule requires human review",
     "thirteenth.inss.separate_assessment: source refresh on structural rule requires human review",
     "thirteenth.irrf.reduction.2026: automatic promotion requires parser-backed hashed evidence",
-    "thirteenth.reference_remuneration: source refresh on structural rule requires human review",
-    "thirteenth.variable_remuneration: source refresh on structural rule requires human review",
-    "vacation.abono_pecuniario: source refresh on structural rule requires human review",
-    "vacation.acquisition_period: source refresh on structural rule requires human review",
-    "vacation.entitlement_days_by_absences: source refresh on structural rule requires human review",
     "vacation.inss.enjoyed: source refresh on structural rule requires human review",
-    "vacation.irrf.reduction.2026: automatic promotion requires parser-backed hashed evidence",
-    "vacation.remuneration_and_constitutional_third: source refresh on structural rule requires human review"
+    "vacation.irrf.reduction.2026: automatic promotion requires parser-backed hashed evidence"
   ],
   "review_evidence_identity": {
     "CAMARA_CLT_ATUALIZADA": {
@@ -50,7 +38,7 @@
     },
     "CAMARA_LEI_15270_2025": {
       "mode": "html-visible-text-links-v1",
-      "raw_snapshot_sha256": "5ef299f1300f427141b90cd5ddddad2e09467fcbfea615ca5bcf2317b6d6379d",
+      "raw_snapshot_sha256": "a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9",
       "review_fingerprint_sha256": "b7e908aa04878f42caf8f2ddb0a700355860463e0a8f48654760c14330c74788"
     },
     "ESOCIAL_TABLES_S13_NT07_2026": {
@@ -60,12 +48,12 @@
     },
     "ESOCIAL_WEB_MEI_2026": {
       "mode": "html-visible-text-links-v1",
-      "raw_snapshot_sha256": "6d67cefa95e494b83935ca781dfecd0285d85e125bdaa9c80ade541663b2a3c7",
-      "review_fingerprint_sha256": "cc5d1139ed27a9397786170918bd4d899da79ccc3a382c30547b1f60bae42ccf"
+      "raw_snapshot_sha256": "9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2",
+      "review_fingerprint_sha256": "dd262462778a1a06a7e716fabf573b2dd3890ce9d316a582d92b6d6726427dce"
     },
     "INSS_TABLE_CURRENT": {
       "mode": "parsed-normalized-payload-v1",
-      "raw_snapshot_sha256": "e101b063af2722590662d796c3370bcb8b6a73554951adac52e5cd6052c7d9f9",
+      "raw_snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
       "review_fingerprint_sha256": "f7f1d85c3f850c45f325e418610f63e0c9a5dd8d4ea4f88a0ccf83600c564b4c"
     },
     "MTE_TERMINATION_FAQ": {
@@ -75,12 +63,12 @@
     },
     "RFB_CP_INCIDENCE_TABLE": {
       "mode": "html-visible-text-links-v1",
-      "raw_snapshot_sha256": "8b721158949f768b02113ec9290a9e49464aa7499c1b27660e03ba3ad73eb7bf",
-      "review_fingerprint_sha256": "779f72317c0b5672f6ee06d6b7c4bc57323a9cc0d75c0c6e4b03169798c8a312"
+      "raw_snapshot_sha256": "790a53f8cc2b967c5e428f0cf50f744c3d0a579ccac5d7b6fac5ce223ffa6185",
+      "review_fingerprint_sha256": "0478fdfcae1392bb62bc6b0a6ae85a150263d914b3434030d9e2ea4fb8a510f8"
     },
     "RFB_IRRF_TABLE_CURRENT": {
       "mode": "parsed-normalized-payload-v1",
-      "raw_snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+      "raw_snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
       "review_fingerprint_sha256": "2882c81f59618da171ee92099c8c24c381620d71740867ca4d9e70e22949c7b0"
     },
     "RFB_QA_IRPF_2026": {
@@ -104,7 +92,7 @@
       "review_fingerprint_sha256": "d8db318a7c29c620ff3cef4c990472b7d65926b047f8fab03a60692894c149e3"
     }
   },
-  "review_key": "68847263fcbd2f51a8483151073f579d317d2dc5bc5e1b94327f88867b0e1c16",
+  "review_key": "ce95d681c61c84fc9a1ff7954806327befbde4b0dae23a7d1d8c58477a4b3b97",
   "review_kind": "SUCCESSOR",
   "rules": [
     {
@@ -245,7 +233,7 @@
         "H28",
         "H29"
       ],
-      "candidate_rule_version": "1.0.2",
+      "candidate_rule_version": "1.0.3",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -256,7 +244,20 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "parser_id": "inss_employee_table_v1",
+          "parser_version": "1.1.0",
+          "retrieval_method": "http_html",
+          "role": "official_operational",
+          "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
+          "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+          "source_id": "INSS_TABLE_CURRENT",
+          "status": "AVAILABLE"
+        }
+      ],
+      "evidence_before": [
+        {
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "parser_id": "inss_employee_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
@@ -267,23 +268,21 @@
           "status": "AVAILABLE"
         }
       ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "parser_id": "inss_employee_table_v1",
-          "parser_version": "1.1.0",
-          "retrieval_method": "http_html",
-          "role": "official_operational",
-          "snapshot_path": "INSS_TABLE_CURRENT/3d/3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9.html",
-          "snapshot_sha256": "3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9",
-          "source_id": "INSS_TABLE_CURRENT",
-          "status": "AVAILABLE"
-        }
-      ],
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "parser_id": "inss_employee_table_v1",
+            "parser_version": "1.1.0",
+            "retrieval_method": "http_html",
+            "role": "official_operational",
+            "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
+            "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+            "source_id": "INSS_TABLE_CURRENT",
+            "status": "AVAILABLE"
+          },
+          "before": {
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "parser_id": "inss_employee_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
@@ -292,23 +291,12 @@
             "snapshot_sha256": "e101b063af2722590662d796c3370bcb8b6a73554951adac52e5cd6052c7d9f9",
             "source_id": "INSS_TABLE_CURRENT",
             "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "parser_id": "inss_employee_table_v1",
-            "parser_version": "1.1.0",
-            "retrieval_method": "http_html",
-            "role": "official_operational",
-            "snapshot_path": "INSS_TABLE_CURRENT/3d/3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9.html",
-            "snapshot_sha256": "3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9",
-            "source_id": "INSS_TABLE_CURRENT",
-            "status": "AVAILABLE"
           }
         }
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.1",
+      "previous_rule_version": "1.0.2",
       "reference_case_ids": [],
       "rule_id": "inss.employee.progressive_table",
       "semantic_changes": []
@@ -397,7 +385,7 @@
         "H28",
         "H29"
       ],
-      "candidate_rule_version": "1.0.3",
+      "candidate_rule_version": "1.0.4",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -408,26 +396,26 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-          "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+          "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
       ],
       "evidence_before": [
         {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-          "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+          "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
@@ -435,24 +423,24 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-            "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+            "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           },
           "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-            "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+            "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           }
@@ -460,7 +448,7 @@
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.2",
+      "previous_rule_version": "1.0.3",
       "reference_case_ids": [],
       "rule_id": "irrf.dependent_deduction",
       "semantic_changes": []
@@ -606,7 +594,7 @@
         "H28",
         "H29"
       ],
-      "candidate_rule_version": "1.0.3",
+      "candidate_rule_version": "1.0.4",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -617,26 +605,26 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-          "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+          "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
       ],
       "evidence_before": [
         {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-          "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+          "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
@@ -644,24 +632,24 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-            "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+            "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           },
           "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-            "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+            "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           }
@@ -669,7 +657,7 @@
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.2",
+      "previous_rule_version": "1.0.3",
       "reference_case_ids": [
         "rfd_irrf_2026_salary_3036",
         "rfd_irrf_2026_salary_4000",
@@ -790,7 +778,7 @@
         "H28",
         "H29"
       ],
-      "candidate_rule_version": "1.0.3",
+      "candidate_rule_version": "1.0.4",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -801,26 +789,26 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-          "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+          "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
       ],
       "evidence_before": [
         {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-          "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+          "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
@@ -828,24 +816,24 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-            "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+            "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           },
           "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-            "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+            "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           }
@@ -853,7 +841,7 @@
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.2",
+      "previous_rule_version": "1.0.3",
       "reference_case_ids": [
         "rfd_irrf_2026_salary_4000",
         "rfd_irrf_2026_salary_5000",
@@ -947,7 +935,7 @@
         "H28",
         "H29"
       ],
-      "candidate_rule_version": "1.0.3",
+      "candidate_rule_version": "1.0.4",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -958,26 +946,26 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-          "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+          "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
       ],
       "evidence_before": [
         {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-          "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+          "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+          "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
           "source_id": "RFB_IRRF_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
@@ -985,24 +973,24 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/56/568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6.html",
-            "snapshot_sha256": "568f5350fcf93802a52e8ba91d2778611cbd1cd8d71abf09d768611c59ea9ec6",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/b5/b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96.html",
+            "snapshot_sha256": "b5131f4bd1b10dd6ae6a8aa96f80f6e319d297c2aa61d6b74b39608a02c77e96",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           },
           "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/35/3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f.html",
-            "snapshot_sha256": "3518438a94a7b74e2be144c7e4401173e674e5649219ebc909e9baccfaef4b7f",
+            "snapshot_path": "RFB_IRRF_TABLE_CURRENT/eb/eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1.html",
+            "snapshot_sha256": "eb64b80c768199be685b6ed1688d221d6cbee61dd71c308ec493c41dd97255c1",
             "source_id": "RFB_IRRF_TABLE_CURRENT",
             "status": "AVAILABLE"
           }
@@ -1010,7 +998,7 @@
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.2",
+      "previous_rule_version": "1.0.3",
       "reference_case_ids": [],
       "rule_id": "irrf.simplified_monthly_discount",
       "semantic_changes": []
@@ -1018,158 +1006,8 @@
     {
       "after": {
         "applicability": [],
-        "applies_to": "contract_selection_and_consumer_gate",
-        "calculation_order": 0,
-        "calculators": [
-          "H26",
-          "H27",
-          "H28",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "rule_specific_key": "technical_non_temporal"
-        },
-        "contexts": [
-          "technical"
-        ],
-        "dependencies": [],
-        "description": "Consumidores devem validar vigência, competência, proveniência, qualidade e compatibilidade antes de usar uma regra.",
-        "domain": "technical",
-        "payload": {
-          "assertions": [
-            "consumer_rejects_incompatible_vigency_or_quality",
-            "generated_at_does_not_prove_vigency"
-          ],
-          "policy_kind": "contract_vigency_and_quality",
-          "type": "policy"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "technical_contract_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "contract_selection_and_consumer_gate",
-        "calculation_order": 0,
-        "calculators": [
-          "H26",
-          "H27",
-          "H28",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "rule_specific_key": "technical_non_temporal"
-        },
-        "contexts": [
-          "technical"
-        ],
-        "dependencies": [],
-        "description": "Consumidores devem validar vigência, competência, proveniência, qualidade e compatibilidade antes de usar uma regra.",
-        "domain": "technical",
-        "payload": {
-          "assertions": [
-            "consumer_rejects_incompatible_vigency_or_quality",
-            "generated_at_does_not_prove_vigency"
-          ],
-          "policy_kind": "contract_vigency_and_quality",
-          "type": "policy"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "technical_contract_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "calculators": [
-        "H26",
-        "H27",
-        "H28",
-        "H29"
-      ],
-      "candidate_rule_version": "1.0.2",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "locator": "technical.contract_vigency_and_quality",
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "repository_snapshot",
-          "role": "internal_governance",
-          "snapshot_path": "SANIDA_TECHNICAL_CONTRACT_GATE_V12/9f/9f65b80382329731a7e7bca03882d81a44ba58fd117b4cc76976a102392b2ac9.json",
-          "snapshot_sha256": "9f65b80382329731a7e7bca03882d81a44ba58fd117b4cc76976a102392b2ac9",
-          "source_id": "SANIDA_TECHNICAL_CONTRACT_GATE_V12",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "locator": "technical.contract_vigency_and_quality",
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "repository_snapshot",
-          "role": "internal_governance",
-          "snapshot_path": "SANIDA_TECHNICAL_CONTRACT_GATE_V12/c1/c190afdd2318916fb55b5925c81e320b6a03f2bc25f3b4c2f06082db7e2ac5f3.json",
-          "snapshot_sha256": "c190afdd2318916fb55b5925c81e320b6a03f2bc25f3b4c2f06082db7e2ac5f3",
-          "source_id": "SANIDA_TECHNICAL_CONTRACT_GATE_V12",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "locator": "technical.contract_vigency_and_quality",
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "repository_snapshot",
-            "role": "internal_governance",
-            "snapshot_path": "SANIDA_TECHNICAL_CONTRACT_GATE_V12/9f/9f65b80382329731a7e7bca03882d81a44ba58fd117b4cc76976a102392b2ac9.json",
-            "snapshot_sha256": "9f65b80382329731a7e7bca03882d81a44ba58fd117b4cc76976a102392b2ac9",
-            "source_id": "SANIDA_TECHNICAL_CONTRACT_GATE_V12",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "locator": "technical.contract_vigency_and_quality",
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "repository_snapshot",
-            "role": "internal_governance",
-            "snapshot_path": "SANIDA_TECHNICAL_CONTRACT_GATE_V12/c1/c190afdd2318916fb55b5925c81e320b6a03f2bc25f3b4c2f06082db7e2ac5f3.json",
-            "snapshot_sha256": "c190afdd2318916fb55b5925c81e320b6a03f2bc25f3b4c2f06082db7e2ac5f3",
-            "source_id": "SANIDA_TECHNICAL_CONTRACT_GATE_V12",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.1",
-      "reference_case_ids": [],
-      "rule_id": "technical.contract_vigency_and_quality",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "completed_vacation_acquisition_periods",
-        "calculation_order": 35,
+        "applies_to": "termination_result_promise",
+        "calculation_order": 5,
         "calculators": [
           "H29"
         ],
@@ -1184,20 +1022,33 @@
         "dependencies": [
           "termination.reason_scope"
         ],
-        "description": "Estados de períodos integrais adquiridos e vencidos na rescisão.",
+        "description": "H29 declara resultado parcial enquanto verbas fora do escopo não forem modeladas.",
         "domain": "termination",
         "payload": {
-          "initial_consumer_may_limit_to_one_period_if_disclosed": true,
-          "overdue_double_requires_explicit_rule": true,
-          "states": [
-            "acquired_within_concession_period",
-            "overdue_beyond_concession_period"
+          "excluded_items": [
+            "notice_pay_or_notice_discount",
+            "fgts_termination_fine",
+            "fgts_withdrawal",
+            "unemployment_insurance",
+            "stability_indemnities",
+            "collective_bargaining_specific_items",
+            "fixed_term_contract_termination_rules",
+            "indirect_termination_without_judicially_resolved_context",
+            "variable_termination_items_not_explicitly_modeled"
           ],
-          "type": "period_state"
+          "included_items": [
+            "salary_balance",
+            "thirteenth_proportional",
+            "vacation_proportional",
+            "acquired_or_overdue_vacation"
+          ],
+          "promise": "partial_estimate",
+          "require_user_disclosure": true,
+          "type": "scope_declaration"
         },
         "update_policy": {
           "auto_publish": false,
-          "rule_class": "structural_rule",
+          "rule_class": "product_scope_rule",
           "structural_review_required": true
         },
         "vigency": {
@@ -1207,8 +1058,8 @@
       "baseline": "current_published_release",
       "before": {
         "applicability": [],
-        "applies_to": "completed_vacation_acquisition_periods",
-        "calculation_order": 35,
+        "applies_to": "termination_result_promise",
+        "calculation_order": 5,
         "calculators": [
           "H29"
         ],
@@ -1223,20 +1074,33 @@
         "dependencies": [
           "termination.reason_scope"
         ],
-        "description": "Estados de períodos integrais adquiridos e vencidos na rescisão.",
+        "description": "H29 declara resultado parcial enquanto verbas fora do escopo não forem modeladas.",
         "domain": "termination",
         "payload": {
-          "initial_consumer_may_limit_to_one_period_if_disclosed": true,
-          "overdue_double_requires_explicit_rule": true,
-          "states": [
-            "acquired_within_concession_period",
-            "overdue_beyond_concession_period"
+          "excluded_items": [
+            "notice_pay_or_notice_discount",
+            "fgts_termination_fine",
+            "fgts_withdrawal",
+            "unemployment_insurance",
+            "stability_indemnities",
+            "collective_bargaining_specific_items",
+            "fixed_term_contract_termination_rules",
+            "indirect_termination_without_judicially_resolved_context",
+            "variable_termination_items_not_explicitly_modeled"
           ],
-          "type": "period_state"
+          "included_items": [
+            "salary_balance",
+            "thirteenth_proportional",
+            "vacation_proportional",
+            "acquired_or_overdue_vacation"
+          ],
+          "promise": "partial_estimate",
+          "require_user_disclosure": true,
+          "type": "scope_declaration"
         },
         "update_policy": {
           "auto_publish": false,
-          "rule_class": "structural_rule",
+          "rule_class": "product_scope_rule",
           "structural_review_required": true
         },
         "vigency": {
@@ -1252,180 +1116,12 @@
         "provenance[0].observed_at_utc",
         "provenance[0].snapshot_path",
         "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
         "quality.last_validated_at_utc",
         "rule_version"
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-          "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-          "source_id": "CAMARA_CLT_ATUALIZADA",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-          "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-          "source_id": "PLANALTO_CLT",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-            "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-            "source_id": "CAMARA_CLT_ATUALIZADA",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-            "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-            "source_id": "PLANALTO_CLT",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [],
-      "rule_id": "termination.acquired_and_overdue_vacation",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "termination_result_promise",
-        "calculation_order": 5,
-        "calculators": [
-          "H29"
-        ],
-        "competence": {
-          "basis": "termination_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "termination"
-        ],
-        "dependencies": [
-          "termination.reason_scope"
-        ],
-        "description": "H29 declara resultado parcial enquanto verbas fora do escopo não forem modeladas.",
-        "domain": "termination",
-        "payload": {
-          "excluded_items": [
-            "notice_pay_or_notice_discount",
-            "fgts_termination_fine",
-            "fgts_withdrawal",
-            "unemployment_insurance",
-            "stability_indemnities",
-            "collective_bargaining_specific_items",
-            "fixed_term_contract_termination_rules",
-            "indirect_termination_without_judicially_resolved_context",
-            "variable_termination_items_not_explicitly_modeled"
-          ],
-          "included_items": [
-            "salary_balance",
-            "thirteenth_proportional",
-            "vacation_proportional",
-            "acquired_or_overdue_vacation"
-          ],
-          "promise": "partial_estimate",
-          "require_user_disclosure": true,
-          "type": "scope_declaration"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "product_scope_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "termination_result_promise",
-        "calculation_order": 5,
-        "calculators": [
-          "H29"
-        ],
-        "competence": {
-          "basis": "termination_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "termination"
-        ],
-        "dependencies": [
-          "termination.reason_scope"
-        ],
-        "description": "H29 declara resultado parcial enquanto verbas fora do escopo não forem modeladas.",
-        "domain": "termination",
-        "payload": {
-          "excluded_items": [
-            "notice_pay_or_notice_discount",
-            "fgts_termination_fine",
-            "fgts_withdrawal",
-            "unemployment_insurance",
-            "stability_indemnities",
-            "collective_bargaining_specific_items",
-            "fixed_term_contract_termination_rules",
-            "indirect_termination_without_judicially_resolved_context",
-            "variable_termination_items_not_explicitly_modeled"
-          ],
-          "included_items": [
-            "salary_balance",
-            "thirteenth_proportional",
-            "vacation_proportional",
-            "acquired_or_overdue_vacation"
-          ],
-          "promise": "partial_estimate",
-          "require_user_disclosure": true,
-          "type": "scope_declaration"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "product_scope_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "calculators": [
-        "H29"
-      ],
-      "candidate_rule_version": "1.0.3",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
           "snapshot_path": "MTE_TERMINATION_FAQ/1c/1c65224b920eac02491322baa8a444ce60418f209fca4f1fa57d09b26e029f3c.html",
@@ -1436,11 +1132,11 @@
       ],
       "evidence_before": [
         {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "MTE_TERMINATION_FAQ/af/af97a38840f693df3c5e8cd1517f077549655a6663004941173163ddcf336dcc.html",
-          "snapshot_sha256": "af97a38840f693df3c5e8cd1517f077549655a6663004941173163ddcf336dcc",
+          "snapshot_path": "MTE_TERMINATION_FAQ/fe/feeb761d79a7138f7e7ca88045252a0c8c6f3efe7d675aa12530a096ac176899.html",
+          "snapshot_sha256": "feeb761d79a7138f7e7ca88045252a0c8c6f3efe7d675aa12530a096ac176899",
           "source_id": "MTE_TERMINATION_FAQ",
           "status": "AVAILABLE"
         }
@@ -1448,7 +1144,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
             "snapshot_path": "MTE_TERMINATION_FAQ/1c/1c65224b920eac02491322baa8a444ce60418f209fca4f1fa57d09b26e029f3c.html",
@@ -1457,11 +1153,11 @@
             "status": "AVAILABLE"
           },
           "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "MTE_TERMINATION_FAQ/af/af97a38840f693df3c5e8cd1517f077549655a6663004941173163ddcf336dcc.html",
-            "snapshot_sha256": "af97a38840f693df3c5e8cd1517f077549655a6663004941173163ddcf336dcc",
+            "snapshot_path": "MTE_TERMINATION_FAQ/fe/feeb761d79a7138f7e7ca88045252a0c8c6f3efe7d675aa12530a096ac176899.html",
+            "snapshot_sha256": "feeb761d79a7138f7e7ca88045252a0c8c6f3efe7d675aa12530a096ac176899",
             "source_id": "MTE_TERMINATION_FAQ",
             "status": "AVAILABLE"
           }
@@ -1469,7 +1165,7 @@
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.2",
+      "previous_rule_version": "1.0.3",
       "reference_case_ids": [],
       "rule_id": "termination.partial_output_scope",
       "semantic_changes": []
@@ -1563,7 +1259,7 @@
       "calculators": [
         "H29"
       ],
-      "candidate_rule_version": "1.0.2",
+      "candidate_rule_version": "1.0.3",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -1574,7 +1270,18 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "retrieval_method": "http_html",
+          "role": "official_operational",
+          "snapshot_path": "ESOCIAL_WEB_MEI_2026/9d/9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2.html",
+          "snapshot_sha256": "9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2",
+          "source_id": "ESOCIAL_WEB_MEI_2026",
+          "status": "AVAILABLE"
+        }
+      ],
+      "evidence_before": [
+        {
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
           "snapshot_path": "ESOCIAL_WEB_MEI_2026/6d/6d67cefa95e494b83935ca781dfecd0285d85e125bdaa9c80ade541663b2a3c7.html",
@@ -1583,34 +1290,23 @@
           "status": "AVAILABLE"
         }
       ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "official_operational",
-          "snapshot_path": "ESOCIAL_WEB_MEI_2026/6f/6f8d842d51ba1af31068a7a3384ef3031efd474be22f134e60052d174f194e8d.html",
-          "snapshot_sha256": "6f8d842d51ba1af31068a7a3384ef3031efd474be22f134e60052d174f194e8d",
-          "source_id": "ESOCIAL_WEB_MEI_2026",
-          "status": "AVAILABLE"
-        }
-      ],
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "ESOCIAL_WEB_MEI_2026/6d/6d67cefa95e494b83935ca781dfecd0285d85e125bdaa9c80ade541663b2a3c7.html",
-            "snapshot_sha256": "6d67cefa95e494b83935ca781dfecd0285d85e125bdaa9c80ade541663b2a3c7",
+            "snapshot_path": "ESOCIAL_WEB_MEI_2026/9d/9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2.html",
+            "snapshot_sha256": "9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2",
             "source_id": "ESOCIAL_WEB_MEI_2026",
             "status": "AVAILABLE"
           },
           "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "ESOCIAL_WEB_MEI_2026/6f/6f8d842d51ba1af31068a7a3384ef3031efd474be22f134e60052d174f194e8d.html",
-            "snapshot_sha256": "6f8d842d51ba1af31068a7a3384ef3031efd474be22f134e60052d174f194e8d",
+            "snapshot_path": "ESOCIAL_WEB_MEI_2026/6d/6d67cefa95e494b83935ca781dfecd0285d85e125bdaa9c80ade541663b2a3c7.html",
+            "snapshot_sha256": "6d67cefa95e494b83935ca781dfecd0285d85e125bdaa9c80ade541663b2a3c7",
             "source_id": "ESOCIAL_WEB_MEI_2026",
             "status": "AVAILABLE"
           }
@@ -1618,7 +1314,7 @@
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.1",
+      "previous_rule_version": "1.0.2",
       "reference_case_ids": [
         "termination_salary_balance_monthly_31_days"
       ],
@@ -1628,610 +1324,6 @@
     {
       "after": {
         "applicability": [],
-        "applies_to": "termination_thirteenth_entitlement",
-        "calculation_order": 30,
-        "calculators": [
-          "H29"
-        ],
-        "competence": {
-          "basis": "termination_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "termination"
-        ],
-        "dependencies": [
-          "termination.reason_scope",
-          "thirteenth.accrual.twelfths"
-        ],
-        "description": "Elegibilidade do 13º proporcional por motivo suportado.",
-        "domain": "termination",
-        "payload": {
-          "code_system": "esocial_table_19_termination_reason",
-          "eligible_codes": [
-            "02",
-            "07",
-            "33"
-          ],
-          "ineligible_codes": [
-            "01"
-          ],
-          "type": "code_eligibility",
-          "unsupported_behavior": "UNSUPPORTED"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "termination_thirteenth_entitlement",
-        "calculation_order": 30,
-        "calculators": [
-          "H29"
-        ],
-        "competence": {
-          "basis": "termination_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "termination"
-        ],
-        "dependencies": [
-          "termination.reason_scope",
-          "thirteenth.accrual.twelfths"
-        ],
-        "description": "Elegibilidade do 13º proporcional por motivo suportado.",
-        "domain": "termination",
-        "payload": {
-          "code_system": "esocial_table_19_termination_reason",
-          "eligible_codes": [
-            "02",
-            "07",
-            "33"
-          ],
-          "ineligible_codes": [
-            "01"
-          ],
-          "type": "code_eligibility",
-          "unsupported_behavior": "UNSUPPORTED"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "calculators": [
-        "H29"
-      ],
-      "candidate_rule_version": "1.0.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-          "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-          "source_id": "CAMARA_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-          "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-          "source_id": "PLANALTO_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-            "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-            "source_id": "CAMARA_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-            "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-            "source_id": "PLANALTO_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [],
-      "rule_id": "termination.thirteenth_proportional",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "current_vacation_acquisition_period_at_termination",
-        "calculation_order": 31,
-        "calculators": [
-          "H29"
-        ],
-        "competence": {
-          "basis": "termination_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "termination"
-        ],
-        "dependencies": [
-          "termination.reason_scope",
-          "vacation.acquisition_period"
-        ],
-        "description": "Elegibilidade das férias proporcionais no período aquisitivo corrente por motivo de desligamento suportado.",
-        "domain": "termination",
-        "payload": {
-          "code_system": "esocial_table_19_termination_reason",
-          "eligible_codes": [
-            "02",
-            "07",
-            "33"
-          ],
-          "ineligible_codes": [
-            "01"
-          ],
-          "type": "code_eligibility",
-          "unsupported_behavior": "UNSUPPORTED"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "current_vacation_acquisition_period_at_termination",
-        "calculation_order": 31,
-        "calculators": [
-          "H29"
-        ],
-        "competence": {
-          "basis": "termination_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "termination"
-        ],
-        "dependencies": [
-          "termination.reason_scope",
-          "vacation.acquisition_period"
-        ],
-        "description": "Elegibilidade das férias proporcionais no período aquisitivo corrente por motivo de desligamento suportado.",
-        "domain": "termination",
-        "payload": {
-          "code_system": "esocial_table_19_termination_reason",
-          "eligible_codes": [
-            "02",
-            "07",
-            "33"
-          ],
-          "ineligible_codes": [
-            "01"
-          ],
-          "type": "code_eligibility",
-          "unsupported_behavior": "UNSUPPORTED"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2026-01-01"
-        }
-      },
-      "calculators": [
-        "H29"
-      ],
-      "candidate_rule_version": "1.0.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-          "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-          "source_id": "CAMARA_CLT_ATUALIZADA",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-          "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-          "source_id": "PLANALTO_CLT",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-            "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-            "source_id": "CAMARA_CLT_ATUALIZADA",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-            "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-            "source_id": "PLANALTO_CLT",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [
-        "vacation_period_cross_year_A02_regression",
-        "termination_reason_01_just_cause",
-        "termination_reason_02_without_just_cause",
-        "termination_reason_07_resignation",
-        "termination_reason_33_mutual_agreement"
-      ],
-      "rule_id": "termination.vacation_proportional",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "thirteenth_entitlement",
-        "calculation_order": 10,
-        "calculators": [
-          "H27",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "description": "Ano de referência para 13º normal; período até a extinção para 13º rescisório dentro da modalidade suportada.",
-          "rule_specific_key": "thirteenth_accrual_reference_year_or_termination_period"
-        },
-        "contexts": [
-          "thirteenth",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "1/12 por mês de serviço; fração igual ou superior a 15 dias conta como mês integral.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "fraction_denominator": 12,
-          "fraction_numerator": 1,
-          "max_units": 12,
-          "method": "one_unit_per_month_if_days_gte_threshold",
-          "qualifying_days": 15,
-          "type": "threshold_accrual"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1962-07-13"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "thirteenth_entitlement",
-        "calculation_order": 10,
-        "calculators": [
-          "H27",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "description": "Ano de referência para 13º normal; período até a extinção para 13º rescisório dentro da modalidade suportada.",
-          "rule_specific_key": "thirteenth_accrual_reference_year_or_termination_period"
-        },
-        "contexts": [
-          "thirteenth",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "1/12 por mês de serviço; fração igual ou superior a 15 dias conta como mês integral.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "fraction_denominator": 12,
-          "fraction_numerator": 1,
-          "max_units": 12,
-          "method": "one_unit_per_month_if_days_gte_threshold",
-          "qualifying_days": 15,
-          "type": "threshold_accrual"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1962-07-13"
-        }
-      },
-      "calculators": [
-        "H27",
-        "H29"
-      ],
-      "candidate_rule_version": "1.0.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-          "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-          "source_id": "CAMARA_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-          "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-          "source_id": "PLANALTO_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-            "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-            "source_id": "CAMARA_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-            "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-            "source_id": "PLANALTO_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [
-        "thirteenth_accrual_14_days_no_avo",
-        "thirteenth_accrual_15_days_one_avo"
-      ],
-      "rule_id": "thirteenth.accrual.twelfths",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "first_installment_of_thirteenth",
-        "calculation_order": 20,
-        "calculators": [
-          "H27"
-        ],
-        "competence": {
-          "basis": "payment_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "thirteenth"
-        ],
-        "dependencies": [],
-        "description": "Adiantamento do 13º com referência fixa no salário do mês anterior e exceções estruturais.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "fixed_reference": "previous_month_salary",
-          "fraction_denominator": 2,
-          "fraction_numerator": 1,
-          "payment_window_end_month": 11,
-          "payment_window_start_month": 2,
-          "special_handling": [
-            "admission_in_year",
-            "variable_remuneration"
-          ],
-          "type": "thirteenth_advance"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1965-08-12"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "first_installment_of_thirteenth",
-        "calculation_order": 20,
-        "calculators": [
-          "H27"
-        ],
-        "competence": {
-          "basis": "payment_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "thirteenth"
-        ],
-        "dependencies": [],
-        "description": "Adiantamento do 13º com referência fixa no salário do mês anterior e exceções estruturais.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "fixed_reference": "previous_month_salary",
-          "fraction_denominator": 2,
-          "fraction_numerator": 1,
-          "payment_window_end_month": 11,
-          "payment_window_start_month": 2,
-          "special_handling": [
-            "admission_in_year",
-            "variable_remuneration"
-          ],
-          "type": "thirteenth_advance"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1965-08-12"
-        }
-      },
-      "calculators": [
-        "H27"
-      ],
-      "candidate_rule_version": "1.0.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-          "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-          "source_id": "CAMARA_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-          "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-          "source_id": "PLANALTO_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-            "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-            "source_id": "CAMARA_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-            "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-            "source_id": "PLANALTO_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [
-        "thirteenth_fixed_advance_previous_month_4000"
-      ],
-      "rule_id": "thirteenth.advance",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
         "applies_to": "thirteenth_social_security_assessment",
         "calculation_order": 25,
         "calculators": [
@@ -2311,7 +1403,7 @@
         "H27",
         "H29"
       ],
-      "candidate_rule_version": "1.0.2",
+      "candidate_rule_version": "1.0.3",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -2322,7 +1414,20 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "parser_id": "inss_employee_table_v1",
+          "parser_version": "1.1.0",
+          "retrieval_method": "http_html",
+          "role": "official_operational",
+          "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
+          "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+          "source_id": "INSS_TABLE_CURRENT",
+          "status": "AVAILABLE"
+        }
+      ],
+      "evidence_before": [
+        {
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "parser_id": "inss_employee_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
@@ -2333,23 +1438,21 @@
           "status": "AVAILABLE"
         }
       ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "parser_id": "inss_employee_table_v1",
-          "parser_version": "1.1.0",
-          "retrieval_method": "http_html",
-          "role": "official_operational",
-          "snapshot_path": "INSS_TABLE_CURRENT/3d/3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9.html",
-          "snapshot_sha256": "3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9",
-          "source_id": "INSS_TABLE_CURRENT",
-          "status": "AVAILABLE"
-        }
-      ],
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "parser_id": "inss_employee_table_v1",
+            "parser_version": "1.1.0",
+            "retrieval_method": "http_html",
+            "role": "official_operational",
+            "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
+            "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+            "source_id": "INSS_TABLE_CURRENT",
+            "status": "AVAILABLE"
+          },
+          "before": {
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "parser_id": "inss_employee_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
@@ -2358,23 +1461,12 @@
             "snapshot_sha256": "e101b063af2722590662d796c3370bcb8b6a73554951adac52e5cd6052c7d9f9",
             "source_id": "INSS_TABLE_CURRENT",
             "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "parser_id": "inss_employee_table_v1",
-            "parser_version": "1.1.0",
-            "retrieval_method": "http_html",
-            "role": "official_operational",
-            "snapshot_path": "INSS_TABLE_CURRENT/3d/3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9.html",
-            "snapshot_sha256": "3ddbf6993e53da9054aaa63e2d964a8fea1576842df39341232cd5da609eacf9",
-            "source_id": "INSS_TABLE_CURRENT",
-            "status": "AVAILABLE"
           }
         }
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.1",
+      "previous_rule_version": "1.0.2",
       "reference_case_ids": [],
       "rule_id": "thirteenth.inss.separate_assessment",
       "semantic_changes": []
@@ -2483,19 +1575,29 @@
         "H27",
         "H29"
       ],
-      "candidate_rule_version": "1.0.4",
+      "candidate_rule_version": "1.0.5",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
         "provenance[0].snapshot_path",
         "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
         "quality.last_validated_at_utc",
         "rule_version"
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "retrieval_method": "http_html",
+          "role": "normative_primary",
+          "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
+          "snapshot_sha256": "a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9",
+          "source_id": "CAMARA_LEI_15270_2025",
+          "status": "AVAILABLE"
+        }
+      ],
+      "evidence_before": [
+        {
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "retrieval_method": "http_html",
           "role": "normative_primary",
           "snapshot_path": "CAMARA_LEI_15270_2025/5e/5ef299f1300f427141b90cd5ddddad2e09467fcbfea615ca5bcf2317b6d6379d.html",
@@ -2504,42 +1606,31 @@
           "status": "AVAILABLE"
         }
       ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_LEI_15270_2025/3c/3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11.html",
-          "snapshot_sha256": "3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11",
-          "source_id": "PLANALTO_LEI_15270_2025",
-          "status": "AVAILABLE"
-        }
-      ],
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "retrieval_method": "http_html",
+            "role": "normative_primary",
+            "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
+            "snapshot_sha256": "a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9",
+            "source_id": "CAMARA_LEI_15270_2025",
+            "status": "AVAILABLE"
+          },
+          "before": {
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "retrieval_method": "http_html",
             "role": "normative_primary",
             "snapshot_path": "CAMARA_LEI_15270_2025/5e/5ef299f1300f427141b90cd5ddddad2e09467fcbfea615ca5bcf2317b6d6379d.html",
             "snapshot_sha256": "5ef299f1300f427141b90cd5ddddad2e09467fcbfea615ca5bcf2317b6d6379d",
             "source_id": "CAMARA_LEI_15270_2025",
             "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_LEI_15270_2025/3c/3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11.html",
-            "snapshot_sha256": "3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11",
-            "source_id": "PLANALTO_LEI_15270_2025",
-            "status": "AVAILABLE"
           }
         }
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.3",
+      "previous_rule_version": "1.0.4",
       "reference_case_ids": [],
       "rule_id": "thirteenth.irrf.reduction.2026",
       "semantic_changes": []
@@ -2547,749 +1638,6 @@
     {
       "after": {
         "applicability": [],
-        "applies_to": "thirteenth_gross_reference",
-        "calculation_order": 11,
-        "calculators": [
-          "H27",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "description": "Rule-specific competence defined by the Phase 1 decision.",
-          "rule_specific_key": "thirteenth_reference_remuneration_cycle"
-        },
-        "contexts": [
-          "thirteenth",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "Referência remuneratória do 13º anual e rescisório.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "annual_reference": "december_due_remuneration",
-          "termination_reference": "termination_month_remuneration",
-          "type": "remuneration_reference"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2021-11-10"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "thirteenth_gross_reference",
-        "calculation_order": 11,
-        "calculators": [
-          "H27",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "description": "Rule-specific competence defined by the Phase 1 decision.",
-          "rule_specific_key": "thirteenth_reference_remuneration_cycle"
-        },
-        "contexts": [
-          "thirteenth",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "Referência remuneratória do 13º anual e rescisório.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "annual_reference": "december_due_remuneration",
-          "termination_reference": "termination_month_remuneration",
-          "type": "remuneration_reference"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2021-11-10"
-        }
-      },
-      "calculators": [
-        "H27",
-        "H29"
-      ],
-      "candidate_rule_version": "1.0.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-          "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-          "source_id": "CAMARA_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-          "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-          "source_id": "PLANALTO_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-            "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-            "source_id": "CAMARA_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-            "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-            "source_id": "PLANALTO_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [],
-      "rule_id": "thirteenth.reference_remuneration",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "variable_component_of_thirteenth",
-        "calculation_order": 12,
-        "calculators": [
-          "H27",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "description": "Rule-specific competence defined by the Phase 1 decision.",
-          "rule_specific_key": "thirteenth_variable_remuneration_cycle"
-        },
-        "contexts": [
-          "thirteenth",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "Tratamento canônico da remuneração variável do 13º.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "accrual_through_month": 11,
-          "include_december_in_final_revision": true,
-          "precomputed_average_allowed_only_as_external_input": true,
-          "revision_deadline_day": 10,
-          "revision_deadline_month": 1,
-          "type": "variable_remuneration"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2021-11-10"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "variable_component_of_thirteenth",
-        "calculation_order": 12,
-        "calculators": [
-          "H27",
-          "H29"
-        ],
-        "competence": {
-          "basis": "rule_specific",
-          "context_overrides": {},
-          "context_rule_specific_keys": {},
-          "description": "Rule-specific competence defined by the Phase 1 decision.",
-          "rule_specific_key": "thirteenth_variable_remuneration_cycle"
-        },
-        "contexts": [
-          "thirteenth",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "Tratamento canônico da remuneração variável do 13º.",
-        "domain": "thirteenth_salary",
-        "payload": {
-          "accrual_through_month": 11,
-          "include_december_in_final_revision": true,
-          "precomputed_average_allowed_only_as_external_input": true,
-          "revision_deadline_day": 10,
-          "revision_deadline_month": 1,
-          "type": "variable_remuneration"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "2021-11-10"
-        }
-      },
-      "calculators": [
-        "H27",
-        "H29"
-      ],
-      "candidate_rule_version": "1.0.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-          "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-          "source_id": "CAMARA_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-          "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-          "source_id": "PLANALTO_DECRETO_10854_2021",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_DECRETO_10854_2021/ed/ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086.html",
-            "snapshot_sha256": "ed345d82746b9cb3cf83aad3886966c2db97812a0d8adb5fb9c842d3ebd6e086",
-            "source_id": "CAMARA_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_DECRETO_10854_2021/17/17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1.html",
-            "snapshot_sha256": "17e2f9f9f01d1c54abbcb7384ec946f8e58e8848a1080ff7bc2f5f5ebbae53d1",
-            "source_id": "PLANALTO_DECRETO_10854_2021",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [],
-      "rule_id": "thirteenth.variable_remuneration",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "vacation_entitled_days_and_corresponding_remuneration_components",
-        "calculation_order": 10,
-        "calculators": [
-          "H28"
-        ],
-        "competence": {
-          "basis": "acquisition_period",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_cash_allowance"
-        ],
-        "dependencies": [],
-        "description": "Conversão de 1/3 do período de férias a que o empregado tem direito e da parcela correspondente da remuneração de férias, preservando principal e terço constitucional como componentes separados.",
-        "domain": "vacation",
-        "payload": {
-          "denominator": 3,
-          "numerator": 1,
-          "rounding": "statutory",
-          "type": "fraction"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1977-04-13"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "vacation_entitled_days_and_corresponding_remuneration_components",
-        "calculation_order": 10,
-        "calculators": [
-          "H28"
-        ],
-        "competence": {
-          "basis": "acquisition_period",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_cash_allowance"
-        ],
-        "dependencies": [],
-        "description": "Conversão de 1/3 do período de férias a que o empregado tem direito e da parcela correspondente da remuneração de férias, preservando principal e terço constitucional como componentes separados.",
-        "domain": "vacation",
-        "payload": {
-          "denominator": 3,
-          "numerator": 1,
-          "rounding": "statutory",
-          "type": "fraction"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1977-04-13"
-        }
-      },
-      "calculators": [
-        "H28"
-      ],
-      "candidate_rule_version": "1.1.2",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-          "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-          "source_id": "CAMARA_CLT_ATUALIZADA",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-          "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-          "source_id": "PLANALTO_CLT",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-            "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-            "source_id": "CAMARA_CLT_ATUALIZADA",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-            "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-            "source_id": "PLANALTO_CLT",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.1.1",
-      "reference_case_ids": [
-        "vacation_abono_entitlement_30_days"
-      ],
-      "rule_id": "vacation.abono_pecuniario",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "vacation_entitlement_period",
-        "calculation_order": 10,
-        "calculators": [
-          "H28",
-          "H29"
-        ],
-        "competence": {
-          "basis": "acquisition_period",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_enjoyed",
-          "vacation_indemnified",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "Período aquisitivo de doze meses ancorado no vínculo, sem reset no ano civil; proporcionalidade conta 1/12 por mês aquisitivo ou fração de pelo menos 15 dias.",
-        "domain": "vacation",
-        "payload": {
-          "anchor": "employment_start_anniversary",
-          "calendar_year_reset": false,
-          "duration_months": 12,
-          "proportional_accrual_method": "one_twelfth_per_acquisition_month_or_fraction_gte_days",
-          "proportional_qualifying_days": 15,
-          "type": "period_rule"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1943-05-01"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "vacation_entitlement_period",
-        "calculation_order": 10,
-        "calculators": [
-          "H28",
-          "H29"
-        ],
-        "competence": {
-          "basis": "acquisition_period",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_enjoyed",
-          "vacation_indemnified",
-          "termination"
-        ],
-        "dependencies": [],
-        "description": "Período aquisitivo de doze meses ancorado no vínculo, sem reset no ano civil; proporcionalidade conta 1/12 por mês aquisitivo ou fração de pelo menos 15 dias.",
-        "domain": "vacation",
-        "payload": {
-          "anchor": "employment_start_anniversary",
-          "calendar_year_reset": false,
-          "duration_months": 12,
-          "proportional_accrual_method": "one_twelfth_per_acquisition_month_or_fraction_gte_days",
-          "proportional_qualifying_days": 15,
-          "type": "period_rule"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1943-05-01"
-        }
-      },
-      "calculators": [
-        "H28",
-        "H29"
-      ],
-      "candidate_rule_version": "1.1.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-          "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-          "source_id": "CAMARA_CLT_ATUALIZADA",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-          "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-          "source_id": "PLANALTO_CLT",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-            "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-            "source_id": "CAMARA_CLT_ATUALIZADA",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-            "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-            "source_id": "PLANALTO_CLT",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.1.3",
-      "reference_case_ids": [
-        "vacation_period_cross_year_A02_regression"
-      ],
-      "rule_id": "vacation.acquisition_period",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "vacation_entitled_days",
-        "calculation_order": 11,
-        "calculators": [
-          "H28"
-        ],
-        "competence": {
-          "basis": "acquisition_period",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_enjoyed"
-        ],
-        "dependencies": [],
-        "description": "Faixas de dias de férias por faltas injustificadas conforme inventário fechado.",
-        "domain": "vacation",
-        "payload": {
-          "bands": [
-            {
-              "entitled_days": 30,
-              "max_absences": 5,
-              "min_absences": 0
-            },
-            {
-              "entitled_days": 24,
-              "max_absences": 14,
-              "min_absences": 6
-            },
-            {
-              "entitled_days": 18,
-              "max_absences": 23,
-              "min_absences": 15
-            },
-            {
-              "entitled_days": 12,
-              "max_absences": 32,
-              "min_absences": 24
-            }
-          ],
-          "input_semantic": "unjustified_absences_in_acquisition_period",
-          "outside_behavior": "UNSUPPORTED",
-          "type": "entitlement_bands"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1943-05-01"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "vacation_entitled_days",
-        "calculation_order": 11,
-        "calculators": [
-          "H28"
-        ],
-        "competence": {
-          "basis": "acquisition_period",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_enjoyed"
-        ],
-        "dependencies": [],
-        "description": "Faixas de dias de férias por faltas injustificadas conforme inventário fechado.",
-        "domain": "vacation",
-        "payload": {
-          "bands": [
-            {
-              "entitled_days": 30,
-              "max_absences": 5,
-              "min_absences": 0
-            },
-            {
-              "entitled_days": 24,
-              "max_absences": 14,
-              "min_absences": 6
-            },
-            {
-              "entitled_days": 18,
-              "max_absences": 23,
-              "min_absences": 15
-            },
-            {
-              "entitled_days": 12,
-              "max_absences": 32,
-              "min_absences": 24
-            }
-          ],
-          "input_semantic": "unjustified_absences_in_acquisition_period",
-          "outside_behavior": "UNSUPPORTED",
-          "type": "entitlement_bands"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1943-05-01"
-        }
-      },
-      "calculators": [
-        "H28"
-      ],
-      "candidate_rule_version": "1.0.4",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-          "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-          "source_id": "CAMARA_CLT_ATUALIZADA",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-          "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-          "source_id": "PLANALTO_CLT",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-            "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-            "source_id": "CAMARA_CLT_ATUALIZADA",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-            "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-            "source_id": "PLANALTO_CLT",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.0.3",
-      "reference_case_ids": [
-        "vacation_entitlement_absences_5",
-        "vacation_entitlement_absences_6",
-        "vacation_entitlement_absences_15",
-        "vacation_entitlement_absences_24",
-        "vacation_entitlement_absences_32"
-      ],
-      "rule_id": "vacation.entitlement_days_by_absences",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
         "applies_to": "enjoyed_vacation_and_constitutional_third",
         "calculation_order": 30,
         "calculators": [
@@ -3382,7 +1730,7 @@
       "calculators": [
         "H28"
       ],
-      "candidate_rule_version": "1.0.3",
+      "candidate_rule_version": "1.0.4",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
@@ -3393,22 +1741,22 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_CP_INCIDENCE_TABLE/8b/8b721158949f768b02113ec9290a9e49464aa7499c1b27660e03ba3ad73eb7bf.html",
-          "snapshot_sha256": "8b721158949f768b02113ec9290a9e49464aa7499c1b27660e03ba3ad73eb7bf",
+          "snapshot_path": "RFB_CP_INCIDENCE_TABLE/79/790a53f8cc2b967c5e428f0cf50f744c3d0a579ccac5d7b6fac5ce223ffa6185.html",
+          "snapshot_sha256": "790a53f8cc2b967c5e428f0cf50f744c3d0a579ccac5d7b6fac5ce223ffa6185",
           "source_id": "RFB_CP_INCIDENCE_TABLE",
           "status": "AVAILABLE"
         }
       ],
       "evidence_before": [
         {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "RFB_CP_INCIDENCE_TABLE/b8/b8ad0e5da5079ca78b9e78bddef029be65abdc2c22b55f91845d3bd5683830be.html",
-          "snapshot_sha256": "b8ad0e5da5079ca78b9e78bddef029be65abdc2c22b55f91845d3bd5683830be",
+          "snapshot_path": "RFB_CP_INCIDENCE_TABLE/28/28f38037772837d656b9da574ec01350dc292120581f6233a3f49e6ba746956e.html",
+          "snapshot_sha256": "28f38037772837d656b9da574ec01350dc292120581f6233a3f49e6ba746956e",
           "source_id": "RFB_CP_INCIDENCE_TABLE",
           "status": "AVAILABLE"
         }
@@ -3416,20 +1764,20 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_CP_INCIDENCE_TABLE/8b/8b721158949f768b02113ec9290a9e49464aa7499c1b27660e03ba3ad73eb7bf.html",
-            "snapshot_sha256": "8b721158949f768b02113ec9290a9e49464aa7499c1b27660e03ba3ad73eb7bf",
+            "snapshot_path": "RFB_CP_INCIDENCE_TABLE/79/790a53f8cc2b967c5e428f0cf50f744c3d0a579ccac5d7b6fac5ce223ffa6185.html",
+            "snapshot_sha256": "790a53f8cc2b967c5e428f0cf50f744c3d0a579ccac5d7b6fac5ce223ffa6185",
             "source_id": "RFB_CP_INCIDENCE_TABLE",
             "status": "AVAILABLE"
           },
           "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "RFB_CP_INCIDENCE_TABLE/b8/b8ad0e5da5079ca78b9e78bddef029be65abdc2c22b55f91845d3bd5683830be.html",
-            "snapshot_sha256": "b8ad0e5da5079ca78b9e78bddef029be65abdc2c22b55f91845d3bd5683830be",
+            "snapshot_path": "RFB_CP_INCIDENCE_TABLE/28/28f38037772837d656b9da574ec01350dc292120581f6233a3f49e6ba746956e.html",
+            "snapshot_sha256": "28f38037772837d656b9da574ec01350dc292120581f6233a3f49e6ba746956e",
             "source_id": "RFB_CP_INCIDENCE_TABLE",
             "status": "AVAILABLE"
           }
@@ -3437,7 +1785,7 @@
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.2",
+      "previous_rule_version": "1.0.3",
       "reference_case_ids": [],
       "rule_id": "vacation.inss.enjoyed",
       "semantic_changes": []
@@ -3545,19 +1893,29 @@
       "calculators": [
         "H28"
       ],
-      "candidate_rule_version": "1.0.4",
+      "candidate_rule_version": "1.0.5",
       "change_class": "SOURCE_REFRESH_NO_CHANGE",
       "changed_paths": [
         "provenance[0].observed_at_utc",
         "provenance[0].snapshot_path",
         "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
         "quality.last_validated_at_utc",
         "rule_version"
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "retrieval_method": "http_html",
+          "role": "normative_primary",
+          "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
+          "snapshot_sha256": "a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9",
+          "source_id": "CAMARA_LEI_15270_2025",
+          "status": "AVAILABLE"
+        }
+      ],
+      "evidence_before": [
+        {
+          "observed_at_utc": "2026-11-12T00:22:05.479730Z",
           "retrieval_method": "http_html",
           "role": "normative_primary",
           "snapshot_path": "CAMARA_LEI_15270_2025/5e/5ef299f1300f427141b90cd5ddddad2e09467fcbfea615ca5bcf2317b6d6379d.html",
@@ -3566,213 +1924,33 @@
           "status": "AVAILABLE"
         }
       ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_LEI_15270_2025/3c/3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11.html",
-          "snapshot_sha256": "3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11",
-          "source_id": "PLANALTO_LEI_15270_2025",
-          "status": "AVAILABLE"
-        }
-      ],
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
+            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "retrieval_method": "http_html",
+            "role": "normative_primary",
+            "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
+            "snapshot_sha256": "a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9",
+            "source_id": "CAMARA_LEI_15270_2025",
+            "status": "AVAILABLE"
+          },
+          "before": {
+            "observed_at_utc": "2026-11-12T00:22:05.479730Z",
             "retrieval_method": "http_html",
             "role": "normative_primary",
             "snapshot_path": "CAMARA_LEI_15270_2025/5e/5ef299f1300f427141b90cd5ddddad2e09467fcbfea615ca5bcf2317b6d6379d.html",
             "snapshot_sha256": "5ef299f1300f427141b90cd5ddddad2e09467fcbfea615ca5bcf2317b6d6379d",
             "source_id": "CAMARA_LEI_15270_2025",
             "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_LEI_15270_2025/3c/3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11.html",
-            "snapshot_sha256": "3c0fff76f9c7b2dba8675d56fb864b8c8f70f8f232aa320028818bc01ebdea11",
-            "source_id": "PLANALTO_LEI_15270_2025",
-            "status": "AVAILABLE"
           }
         }
       ],
       "historical_semantic_status": "NOT_APPLICABLE",
       "occurrence": 0,
-      "previous_rule_version": "1.0.3",
+      "previous_rule_version": "1.0.4",
       "reference_case_ids": [],
       "rule_id": "vacation.irrf.reduction.2026",
-      "semantic_changes": []
-    },
-    {
-      "after": {
-        "applicability": [],
-        "applies_to": "vacation_remuneration_components_and_constitutional_third",
-        "calculation_order": 20,
-        "calculators": [
-          "H28",
-          "H29"
-        ],
-        "competence": {
-          "basis": "payment_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_enjoyed",
-          "vacation_indemnified",
-          "termination",
-          "vacation_cash_allowance"
-        ],
-        "dependencies": [],
-        "description": "Componentes da remuneração de férias e do adicional constitucional; no contexto vacation_cash_allowance, a base representa o principal do abono correspondente aos dias convertidos, mantendo o terço como componente separado.",
-        "domain": "vacation",
-        "payload": {
-          "components": [
-            {
-              "basis": "vacation_pay_base",
-              "component": "vacation_remuneration",
-              "multiplier": "1"
-            },
-            {
-              "basis": "vacation_remuneration",
-              "component": "constitutional_third",
-              "multiplier": "0.3333333333333333333333333333"
-            }
-          ],
-          "type": "component_formula"
-        },
-        "rounding_policy": {
-          "decimal_places": 2,
-          "mode": "ROUND_HALF_UP",
-          "stage": "per_component"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1988-10-05"
-        }
-      },
-      "baseline": "current_published_release",
-      "before": {
-        "applicability": [],
-        "applies_to": "vacation_remuneration_components_and_constitutional_third",
-        "calculation_order": 20,
-        "calculators": [
-          "H28",
-          "H29"
-        ],
-        "competence": {
-          "basis": "payment_date",
-          "context_overrides": {},
-          "context_rule_specific_keys": {}
-        },
-        "contexts": [
-          "vacation_enjoyed",
-          "vacation_indemnified",
-          "termination",
-          "vacation_cash_allowance"
-        ],
-        "dependencies": [],
-        "description": "Componentes da remuneração de férias e do adicional constitucional; no contexto vacation_cash_allowance, a base representa o principal do abono correspondente aos dias convertidos, mantendo o terço como componente separado.",
-        "domain": "vacation",
-        "payload": {
-          "components": [
-            {
-              "basis": "vacation_pay_base",
-              "component": "vacation_remuneration",
-              "multiplier": "1"
-            },
-            {
-              "basis": "vacation_remuneration",
-              "component": "constitutional_third",
-              "multiplier": "0.3333333333333333333333333333"
-            }
-          ],
-          "type": "component_formula"
-        },
-        "rounding_policy": {
-          "decimal_places": 2,
-          "mode": "ROUND_HALF_UP",
-          "stage": "per_component"
-        },
-        "update_policy": {
-          "auto_publish": false,
-          "rule_class": "structural_rule",
-          "structural_review_required": true
-        },
-        "vigency": {
-          "effective_from": "1988-10-05"
-        }
-      },
-      "calculators": [
-        "H28",
-        "H29"
-      ],
-      "candidate_rule_version": "1.1.2",
-      "change_class": "SOURCE_REFRESH_NO_CHANGE",
-      "changed_paths": [
-        "provenance[0].observed_at_utc",
-        "provenance[0].snapshot_path",
-        "provenance[0].snapshot_sha256",
-        "provenance[0].source_id",
-        "quality.last_validated_at_utc",
-        "rule_version"
-      ],
-      "evidence_after": [
-        {
-          "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-          "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-          "source_id": "CAMARA_CLT_ATUALIZADA",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_before": [
-        {
-          "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-          "retrieval_method": "http_html",
-          "role": "normative_primary",
-          "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-          "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-          "source_id": "PLANALTO_CLT",
-          "status": "AVAILABLE"
-        }
-      ],
-      "evidence_changed": [
-        {
-          "after": {
-            "observed_at_utc": "2026-11-11T23:38:34.979817Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "CAMARA_CLT_ATUALIZADA/ba/bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
-            "snapshot_sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-            "source_id": "CAMARA_CLT_ATUALIZADA",
-            "status": "AVAILABLE"
-          },
-          "before": {
-            "observed_at_utc": "2026-10-05T23:00:12.674829Z",
-            "retrieval_method": "http_html",
-            "role": "normative_primary",
-            "snapshot_path": "PLANALTO_CLT/9f/9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4.html",
-            "snapshot_sha256": "9f9e535624098bf086652169adfe149fe1f1b4bbacd9b916cfd4b18d65c60dc4",
-            "source_id": "PLANALTO_CLT",
-            "status": "AVAILABLE"
-          }
-        }
-      ],
-      "historical_semantic_status": "NOT_APPLICABLE",
-      "occurrence": 0,
-      "previous_rule_version": "1.1.1",
-      "reference_case_ids": [],
-      "rule_id": "vacation.remuneration_and_constitutional_third",
       "semantic_changes": []
     }
   ],
