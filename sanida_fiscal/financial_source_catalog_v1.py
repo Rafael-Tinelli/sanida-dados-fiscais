@@ -124,6 +124,7 @@ def run_registered_financial_source_pipeline(
         retry_policy=RetryPolicy(max_attempts=max_attempts, timeout_seconds=timeout_seconds),
         transport=transport,
         headers=headers or DEFAULT_HEADERS,
+        retry_unconditional_304=not use_http_validators,
     )
 
     return run_source_pipeline(
