@@ -6,7 +6,7 @@
     "H29"
   ],
   "approval": {
-    "required_command": "/approve ce95d681c61c84fc9a1ff7954806327befbde4b0dae23a7d1d8c58477a4b3b97",
+    "required_command": "/approve 9fc355b990bad4bcd232e6fb33f7c77d70953331472a5104c65dc0a9fa0d33f1",
     "stale_review_must_block_publication": true
   },
   "bootstrap_baseline": null,
@@ -14,7 +14,7 @@
   "candidate_rule_count": 32,
   "candidate_schema_version": "1.2.0",
   "contract_changed_paths": [],
-  "created_at_utc": "2026-11-28T17:48:41.365775Z",
+  "created_at_utc": "2026-11-30T22:54:19.460506Z",
   "previous_release_id": "fiscal-v1-sha256-3e7e4f8a7031484e4944150b363d739feef852a1b5abbe90b4e6c0e7449c2e94",
   "promotion_outcome": "REVIEW_REQUIRED",
   "reasons": [
@@ -48,18 +48,18 @@
     },
     "ESOCIAL_WEB_MEI_2026": {
       "mode": "html-visible-text-links-v1",
-      "raw_snapshot_sha256": "9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2",
+      "raw_snapshot_sha256": "d576b0d7528e39f6694ae5ddaa5771f0121a7ae4e4fa58f0a38e98bcebbb745f",
       "review_fingerprint_sha256": "dd262462778a1a06a7e716fabf573b2dd3890ce9d316a582d92b6d6726427dce"
     },
     "INSS_TABLE_CURRENT": {
       "mode": "parsed-normalized-payload-v1",
-      "raw_snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+      "raw_snapshot_sha256": "3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603",
       "review_fingerprint_sha256": "f7f1d85c3f850c45f325e418610f63e0c9a5dd8d4ea4f88a0ccf83600c564b4c"
     },
     "MTE_TERMINATION_FAQ": {
       "mode": "html-visible-text-links-v1",
-      "raw_snapshot_sha256": "1c65224b920eac02491322baa8a444ce60418f209fca4f1fa57d09b26e029f3c",
-      "review_fingerprint_sha256": "584536f74a7e4bae6556b43fb91ea1d39eca983bbf8fcddab343d60befc3f567"
+      "raw_snapshot_sha256": "c5696c891dac24d173d843c09fff3f54a7d9526ce2a76c6656131ec117f3f1a4",
+      "review_fingerprint_sha256": "405cb0018b111ba1f222fa4033ab9bfc8931de94ae927e4638c57e83c6044831"
     },
     "RFB_CP_INCIDENCE_TABLE": {
       "mode": "html-visible-text-links-v1",
@@ -92,7 +92,7 @@
       "review_fingerprint_sha256": "d8db318a7c29c620ff3cef4c990472b7d65926b047f8fab03a60692894c149e3"
     }
   },
-  "review_key": "ce95d681c61c84fc9a1ff7954806327befbde4b0dae23a7d1d8c58477a4b3b97",
+  "review_key": "9fc355b990bad4bcd232e6fb33f7c77d70953331472a5104c65dc0a9fa0d33f1",
   "review_kind": "SUCCESSOR",
   "rules": [
     {
@@ -244,13 +244,13 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "parser_id": "inss_employee_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
-          "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+          "snapshot_path": "INSS_TABLE_CURRENT/32/3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603.html",
+          "snapshot_sha256": "3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603",
           "source_id": "INSS_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
@@ -271,13 +271,13 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "parser_id": "inss_employee_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
-            "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+            "snapshot_path": "INSS_TABLE_CURRENT/32/3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603.html",
+            "snapshot_sha256": "3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603",
             "source_id": "INSS_TABLE_CURRENT",
             "status": "AVAILABLE"
           },
@@ -396,7 +396,7 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
@@ -423,7 +423,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
@@ -605,7 +605,7 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
@@ -632,7 +632,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
@@ -789,7 +789,7 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
@@ -816,7 +816,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
@@ -946,7 +946,7 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "parser_id": "rfb_irrf_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
@@ -973,7 +973,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "parser_id": "rfb_irrf_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
@@ -1121,11 +1121,11 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "MTE_TERMINATION_FAQ/1c/1c65224b920eac02491322baa8a444ce60418f209fca4f1fa57d09b26e029f3c.html",
-          "snapshot_sha256": "1c65224b920eac02491322baa8a444ce60418f209fca4f1fa57d09b26e029f3c",
+          "snapshot_path": "MTE_TERMINATION_FAQ/c5/c5696c891dac24d173d843c09fff3f54a7d9526ce2a76c6656131ec117f3f1a4.html",
+          "snapshot_sha256": "c5696c891dac24d173d843c09fff3f54a7d9526ce2a76c6656131ec117f3f1a4",
           "source_id": "MTE_TERMINATION_FAQ",
           "status": "AVAILABLE"
         }
@@ -1144,11 +1144,11 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "MTE_TERMINATION_FAQ/1c/1c65224b920eac02491322baa8a444ce60418f209fca4f1fa57d09b26e029f3c.html",
-            "snapshot_sha256": "1c65224b920eac02491322baa8a444ce60418f209fca4f1fa57d09b26e029f3c",
+            "snapshot_path": "MTE_TERMINATION_FAQ/c5/c5696c891dac24d173d843c09fff3f54a7d9526ce2a76c6656131ec117f3f1a4.html",
+            "snapshot_sha256": "c5696c891dac24d173d843c09fff3f54a7d9526ce2a76c6656131ec117f3f1a4",
             "source_id": "MTE_TERMINATION_FAQ",
             "status": "AVAILABLE"
           },
@@ -1270,11 +1270,11 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "ESOCIAL_WEB_MEI_2026/9d/9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2.html",
-          "snapshot_sha256": "9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2",
+          "snapshot_path": "ESOCIAL_WEB_MEI_2026/d5/d576b0d7528e39f6694ae5ddaa5771f0121a7ae4e4fa58f0a38e98bcebbb745f.html",
+          "snapshot_sha256": "d576b0d7528e39f6694ae5ddaa5771f0121a7ae4e4fa58f0a38e98bcebbb745f",
           "source_id": "ESOCIAL_WEB_MEI_2026",
           "status": "AVAILABLE"
         }
@@ -1293,11 +1293,11 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "ESOCIAL_WEB_MEI_2026/9d/9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2.html",
-            "snapshot_sha256": "9db96a68ed7947beee4dca80a5cac8a1e9882e2526d455b1bdb4a9a3c45773a2",
+            "snapshot_path": "ESOCIAL_WEB_MEI_2026/d5/d576b0d7528e39f6694ae5ddaa5771f0121a7ae4e4fa58f0a38e98bcebbb745f.html",
+            "snapshot_sha256": "d576b0d7528e39f6694ae5ddaa5771f0121a7ae4e4fa58f0a38e98bcebbb745f",
             "source_id": "ESOCIAL_WEB_MEI_2026",
             "status": "AVAILABLE"
           },
@@ -1414,13 +1414,13 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "parser_id": "inss_employee_table_v1",
           "parser_version": "1.1.0",
           "retrieval_method": "http_html",
           "role": "official_operational",
-          "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
-          "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+          "snapshot_path": "INSS_TABLE_CURRENT/32/3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603.html",
+          "snapshot_sha256": "3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603",
           "source_id": "INSS_TABLE_CURRENT",
           "status": "AVAILABLE"
         }
@@ -1441,13 +1441,13 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "parser_id": "inss_employee_table_v1",
             "parser_version": "1.1.0",
             "retrieval_method": "http_html",
             "role": "official_operational",
-            "snapshot_path": "INSS_TABLE_CURRENT/86/864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925.html",
-            "snapshot_sha256": "864480b390c82a4e506196cc503a0a9d450e8c3d2d4abe5a87261138d6c6e925",
+            "snapshot_path": "INSS_TABLE_CURRENT/32/3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603.html",
+            "snapshot_sha256": "3216f8da3e25f7eaa2ff467e779a3e5181ad19da9724fbc0cd5c43ec41f29603",
             "source_id": "INSS_TABLE_CURRENT",
             "status": "AVAILABLE"
           },
@@ -1586,7 +1586,7 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "retrieval_method": "http_html",
           "role": "normative_primary",
           "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
@@ -1609,7 +1609,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "retrieval_method": "http_html",
             "role": "normative_primary",
             "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
@@ -1741,7 +1741,7 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "retrieval_method": "http_html",
           "role": "official_operational",
           "snapshot_path": "RFB_CP_INCIDENCE_TABLE/79/790a53f8cc2b967c5e428f0cf50f744c3d0a579ccac5d7b6fac5ce223ffa6185.html",
@@ -1764,7 +1764,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "retrieval_method": "http_html",
             "role": "official_operational",
             "snapshot_path": "RFB_CP_INCIDENCE_TABLE/79/790a53f8cc2b967c5e428f0cf50f744c3d0a579ccac5d7b6fac5ce223ffa6185.html",
@@ -1904,7 +1904,7 @@
       ],
       "evidence_after": [
         {
-          "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+          "observed_at_utc": "2026-11-30T22:54:19.460506Z",
           "retrieval_method": "http_html",
           "role": "normative_primary",
           "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
@@ -1927,7 +1927,7 @@
       "evidence_changed": [
         {
           "after": {
-            "observed_at_utc": "2026-11-28T17:48:41.365775Z",
+            "observed_at_utc": "2026-11-30T22:54:19.460506Z",
             "retrieval_method": "http_html",
             "role": "normative_primary",
             "snapshot_path": "CAMARA_LEI_15270_2025/a3/a3b3798b0b0d44451fc7922fa4ee63a7b2686c7c58c8c6b81baaf0450f3d11f9.html",
