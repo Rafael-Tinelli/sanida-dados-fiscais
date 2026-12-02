@@ -1,5 +1,5 @@
 {
-  "attempted_at_utc": "2026-11-30T22:54:19.460506Z",
+  "attempted_at_utc": "2026-12-02T07:15:46.694333Z",
   "candidate_release_id": "candidate-v1-2",
   "changed_rules": [
     {
@@ -171,6 +171,6 @@
     "vacation.irrf.reduction.2026: automatic promotion requires parser-backed hashed evidence"
   ],
   "review_issue_action": "UPSERT_REQUIRED",
-  "review_key": "9fc355b990bad4bcd232e6fb33f7c77d70953331472a5104c65dc0a9fa0d33f1",
+  "review_key": "f4f78cddf744adb5fbe4a16481bfbeac4fb19223fe9bf7dbc3812558250ac58b",
   "schema_version": "1.0.0"
 }
