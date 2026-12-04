@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
   "meta": {
-    "generated_at_utc": "2026-12-03T22:08:11Z",
+    "generated_at_utc": "2026-12-04T11:33:27Z",
     "timezone": "America/Sao_Paulo",
     "window": {
       "months": 120,
       "start_date": "2017-01-01",
-      "end_date": "2026-12-03"
+      "end_date": "2026-12-04"
     },
     "methodology": {
       "selic_monthly": "last_SGS_432_observation_in_calendar_month_percent_per_year",
@@ -21,8 +21,8 @@
         "collection_mode": "chunked_12_months_v1",
         "parser_id": "bcb_selic_meta_sgs432_history_v1",
         "parser_version": "1.0.0",
-        "observed_at_utc": "2026-12-03T22:08:11Z",
-        "observation_count": 3624,
+        "observed_at_utc": "2026-12-04T11:33:27Z",
+        "observation_count": 3625,
         "segment_count": 10,
         "reused_segment_count": 9,
         "segments": [
@@ -172,19 +172,19 @@
           },
           {
             "source_id": "BCB_SELIC_META_SGS_432",
-            "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?dataInicial=01%2F01%2F2026&dataFinal=03%2F12%2F2026&formato=json",
+            "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?dataInicial=01%2F01%2F2026&dataFinal=04%2F12%2F2026&formato=json",
             "http_code": 200,
-            "snapshot_sha256": "bdc93dfe0bf2c1babc53568e81ee7966ecd2dac48fdf40c3a97b47fcbba7c04d",
-            "candidate_sha256": "c1e7a65633afc3f6e609fe65e013b618f70bb2afd041d1edfc6196ab9e30e027",
+            "snapshot_sha256": "3418fe2a149c27902e8476839cdb8c997df3c7c897eb6c886f6679f8928c6e87",
+            "candidate_sha256": "2bf02b6461121bc81a678ad6bd78248d5c78fc90b9d2e131fa596f3616ad54fd",
             "parser_id": "bcb_selic_meta_sgs432_history_v1",
             "parser_version": "1.0.0",
-            "observed_at_utc": "2026-12-03T22:08:11Z",
-            "observation_count": 337,
-            "candidate_path": "BCB_SELIC_META_SGS_432/c1/c1e7a65633afc3f6e609fe65e013b618f70bb2afd041d1edfc6196ab9e30e027.json",
-            "snapshot_path": "BCB_SELIC_META_SGS_432/bd/bdc93dfe0bf2c1babc53568e81ee7966ecd2dac48fdf40c3a97b47fcbba7c04d.json",
+            "observed_at_utc": "2026-12-04T11:33:27Z",
+            "observation_count": 338,
+            "candidate_path": "BCB_SELIC_META_SGS_432/2b/2bf02b6461121bc81a678ad6bd78248d5c78fc90b9d2e131fa596f3616ad54fd.json",
+            "snapshot_path": "BCB_SELIC_META_SGS_432/34/3418fe2a149c27902e8476839cdb8c997df3c7c897eb6c886f6679f8928c6e87.json",
             "reused_immutable_segment": false,
             "start_date": "2026-01-01",
-            "end_date": "2026-12-03"
+            "end_date": "2026-12-04"
           }
         ]
       },
@@ -193,7 +193,7 @@
         "collection_mode": "chunked_12_months_v1",
         "parser_id": "bcb_cdi_daily_sgs12_history_v1",
         "parser_version": "1.0.0",
-        "observed_at_utc": "2026-12-03T22:08:11Z",
+        "observed_at_utc": "2026-12-04T11:33:27Z",
         "observation_count": 2488,
         "segment_count": 10,
         "reused_segment_count": 9,
@@ -344,24 +344,24 @@
           },
           {
             "source_id": "BCB_CDI_DAILY_SGS_12",
-            "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?dataInicial=01%2F01%2F2026&dataFinal=03%2F12%2F2026&formato=json",
+            "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?dataInicial=01%2F01%2F2026&dataFinal=04%2F12%2F2026&formato=json",
             "http_code": 200,
             "snapshot_sha256": "86370c52d79dcfdbf79011c4582e6fd2285feb3533c64554c9aadb295a7ab010",
-            "candidate_sha256": "07a6406be6a5d368965bb6fb364eb8bb4def905e039ca76286f2d8c1556906d0",
+            "candidate_sha256": "66c83f2baead1f3ec1b9e06b37a1bfde92be05e6b73bf93b42cd01bfdf6fa063",
             "parser_id": "bcb_cdi_daily_sgs12_history_v1",
             "parser_version": "1.0.0",
-            "observed_at_utc": "2026-12-03T22:08:11Z",
+            "observed_at_utc": "2026-12-04T11:33:27Z",
             "observation_count": 229,
-            "candidate_path": "BCB_CDI_DAILY_SGS_12/07/07a6406be6a5d368965bb6fb364eb8bb4def905e039ca76286f2d8c1556906d0.json",
+            "candidate_path": "BCB_CDI_DAILY_SGS_12/66/66c83f2baead1f3ec1b9e06b37a1bfde92be05e6b73bf93b42cd01bfdf6fa063.json",
             "snapshot_path": "BCB_CDI_DAILY_SGS_12/86/86370c52d79dcfdbf79011c4582e6fd2285feb3533c64554c9aadb295a7ab010.json",
             "reused_immutable_segment": false,
             "start_date": "2026-01-01",
-            "end_date": "2026-12-03"
+            "end_date": "2026-12-04"
           }
         ]
       }
     },
-    "latest_cdi_observation_age_calendar_days": 1,
+    "latest_cdi_observation_age_calendar_days": 2,
     "max_latest_cdi_observation_age_calendar_days": 7,
     "errors": [],
     "warnings": []
@@ -1679,7 +1679,7 @@
     {
       "month": "2026-12",
       "month_complete": false,
-      "selic_observation_date": "2026-12-03",
+      "selic_observation_date": "2026-12-04",
       "selic_annual_rate_pct": 13.75,
       "cdi_observation_date": "2026-12-02",
       "cdi_daily_rate_pct": 0.050788,
