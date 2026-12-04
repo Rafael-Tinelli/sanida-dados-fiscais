@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "meta": {
-    "generated_at_utc": "2026-12-04T17:08:58Z",
+    "generated_at_utc": "2026-12-04T23:58:30Z",
     "sources": {
       "selic": {
         "source_id": "BCB_SELIC_META_SGS_432",
@@ -12,7 +12,7 @@
         "candidate_sha256": "a281b2d60649b75bf9110e4dfe271bb1f06d348982ce187fedd8b906fb2bcc19",
         "parser_id": "bcb_selic_meta_sgs432_v1",
         "parser_version": "1.1.0",
-        "observed_at_utc": "2026-12-04T17:08:58Z",
+        "observed_at_utc": "2026-12-04T23:58:30Z",
         "source_observation_date": "2026-12-04",
         "series_code": 432,
         "source_value_pct": "13.75",
@@ -28,7 +28,7 @@
         "candidate_sha256": "b878ae750e258a32944c6aa26dea5a1e22913835d79a8db0518a96652806b905",
         "parser_id": "bcb_cdi_daily_sgs12_v1",
         "parser_version": "1.0.0",
-        "observed_at_utc": "2026-12-04T17:08:58Z",
+        "observed_at_utc": "2026-12-04T23:58:30Z",
         "source_observation_date": "2026-12-03",
         "series_code": 12,
         "source_value_pct": "0.050788",
