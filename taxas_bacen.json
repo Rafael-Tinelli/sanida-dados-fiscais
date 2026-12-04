@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "meta": {
-    "generated_at_utc": "2026-12-04T08:16:46Z",
+    "generated_at_utc": "2026-12-04T17:08:58Z",
     "sources": {
       "selic": {
         "source_id": "BCB_SELIC_META_SGS_432",
@@ -12,7 +12,7 @@
         "candidate_sha256": "a281b2d60649b75bf9110e4dfe271bb1f06d348982ce187fedd8b906fb2bcc19",
         "parser_id": "bcb_selic_meta_sgs432_v1",
         "parser_version": "1.1.0",
-        "observed_at_utc": "2026-12-04T08:16:46Z",
+        "observed_at_utc": "2026-12-04T17:08:58Z",
         "source_observation_date": "2026-12-04",
         "series_code": 432,
         "source_value_pct": "13.75",
@@ -24,12 +24,12 @@
         "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados/ultimos/1?formato=json",
         "http_code": 200,
         "collection_status": "COLLECTED",
-        "snapshot_sha256": "d042ade7bd3732d77ccb34797c65d8ad822a30ce49e42522ca1c36746fed099d",
-        "candidate_sha256": "b196f690f72bd09b25345328bf2a50b417b1fbad722c0df0680e9179619e6baa",
+        "snapshot_sha256": "2843bb294cd62d029beb84bfe1da75a6c6b0c1e7e18cb8415f555d9d3c674847",
+        "candidate_sha256": "b878ae750e258a32944c6aa26dea5a1e22913835d79a8db0518a96652806b905",
         "parser_id": "bcb_cdi_daily_sgs12_v1",
         "parser_version": "1.0.0",
-        "observed_at_utc": "2026-12-04T08:16:46Z",
-        "source_observation_date": "2026-12-02",
+        "observed_at_utc": "2026-12-04T17:08:58Z",
+        "source_observation_date": "2026-12-03",
         "series_code": 12,
         "source_value_pct": "0.050788",
         "source_unit": "percent_per_business_day",
